@@ -105,7 +105,7 @@
       - [5.2.3.8. Team Collaboration Insights during Sprint](docs/1asi0730-2620-8137-report.md#5238-team-collaboration-insights-during-sprint)
 
 
-    - [5.2.4. Sprint 4](docs/1asi0730-2620-8137-report.md#524-sprint-2)
+    - [5.2.4. Sprint 4](docs/1asi0730-2620-8137-report.md#524-sprint-4)
       - [5.2.4.1. Sprint Planning 4](docs/1asi0730-2620-8137-report.md#5241-sprint-planning-4)
       - [5.2.4.2. Aspect Leaders and Collaborators](docs/1asi0730-2620-8137-report.md#5242-aspect-leaders-and-collaborators)
       - [5.2.4.3. Sprint Backlog 4](docs/1asi0730-2620-8137-report.md#5243-sprint-backlog-4)
