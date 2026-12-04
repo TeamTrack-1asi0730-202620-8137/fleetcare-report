@@ -116,6 +116,6 @@
     - [5.3.3. Evaluaciones basadas en heurísticas](docs/1asi0730-2620-8137-report.md#533-evaluaciones-basadas-en-heurísticas)
   - [5.4. About-the-Product Video](docs/1asi0730-2620-8137-report.md#54-about-the-product-video)
 - [**Conclusiones**](docs/1asi0730-2620-8137-report.md#conclusiones)
-  - [Conclusions and recommendations](docs/1asi0730-2620-8137-report.md#conclusiones-y-recomendaciones)
+  - [Conclusiones y recomendaciones](docs/1asi0730-2620-8137-report.md#conclusiones-y-recomendaciones)
 - [**Bibliografía**](docs/1asi0730-2620-8137-report.md#bibliografía)
 - [**Anexos**](docs/1asi0730-2620-8137-report.md#anexos)
